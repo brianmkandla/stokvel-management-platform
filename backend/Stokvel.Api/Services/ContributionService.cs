@@ -1,9 +1,12 @@
 namespace Stokvel.Api.Services
 {
-    public decimal CalculateTotalContributions(IEnumerable<decimal> contributionAmounts)
+    public class ContributionService : IContributionService
     {
-        ArgumentNullException.ThrowIfNull(contributionAmounts);
+        public decimal CalculateTotalContributions(IEnumerable<decimal> contributionAmounts)
+        {
+            ArgumentNullException.ThrowIfNull(contributionAmounts);
 
-        return contributionAmounts.Sum();
+            return contributionAmounts.Sum();
+        }
     }
 }

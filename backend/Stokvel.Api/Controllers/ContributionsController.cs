@@ -7,9 +7,9 @@ namespace Stokvel.Api.Controllers;
 [Route("api/v1/contributions")]
 public class ContributionsController : ControllerBase
 {
-    private readonly ContributionService _contributionService;
+    private readonly IContributionService _contributionService;
 
-    public ContributionsController(ContributionService contributionService)
+    public ContributionsController(IContributionService contributionService)
     {
         _contributionService = contributionService;
     }

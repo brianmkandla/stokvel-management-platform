@@ -6,7 +6,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
-builder.Services.AddScoped<ContributionService>();
+builder.Services.AddScoped<IContributionService, ContributionService>();
 
 var app = builder.Build();
 
